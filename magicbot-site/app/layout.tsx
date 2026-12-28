@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Magicbot | AI WhatsApp Automation for UAE Businesses",
+  title: "Magic Bot Information Technology Consultancy | Magicbot",
   description:
-    "Magicbot helps UAE businesses automate WhatsApp replies, qualify leads, book appointments, and close support tickets.",
+    "IT consultancy in Abu Dhabi. We help UAE businesses and service centers handle customer requests with AI on the messaging channels their customers use.",
 };
 
 export default function RootLayout({
