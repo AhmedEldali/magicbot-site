@@ -364,7 +364,7 @@ document.querySelectorAll('.card').forEach(c=>io.observe(c));
 
 /* Ilyasi speaks (browser Arabic voice) */
 const LINES={
- pitch:'هلا والله! أنا إلياسي من ماجيك بوت. أرد على زبائنك ليل ونهار، أرتّب طلباتك، وأصمّم إعلاناتك بشعارك. كل شيء بالأزرار وبالعربي. اضغط راسلنا، وخلّها علينا.',
+ pitch:'هلا والله! أنا إلياسي من ماجيك بوت. أرد على عملائك ليل ونهار، أرتّب طلباتك، وأصمّم إعلاناتك بشعارك. كل شيء بالأزرار وبالعربي. اضغط راسلنا، وخلّها علينا.',
  s1:'زبونك يسأل الساعة اثنين الفجر؟ أنا أرد عليه فوراً، وأحوّل لك المهم بس.',
  s2:'كل طلب له رقم وحالة، والزبون يعرف وين وصلت معاملته بدون ما يتصل عليك.',
  s3:'صوّر منتجك وأرسله لي، وأرجّع لك تصاميم جاهزة بشعارك وألوانك.'
@@ -382,7 +382,23 @@ function speak(text){
   try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=arVoice;u.lang=arVoice.lang;u.rate=1;
     u.onstart=()=>talk(true);u.onend=u.onerror=()=>talk(false);speechSynthesis.speak(u)}catch(e){talk(false)}
 }
-document.querySelectorAll('[data-speak]').forEach(b=>b.addEventListener('click',()=>speak(LINES[b.dataset.speak])));
+const VOICE={pitch:'/audio/pitch.m4a',s1:'/audio/s1.m4a',s2:'/audio/s2.m4a',s3:'/audio/s3.m4a'};
+let clip=null;
+function speakRec(key){
+  const src=VOICE[key];if(!src)return speak(LINES[key]);
+  try{speechSynthesis.cancel()}catch(e){}
+  if(clip){clip.pause();clip.currentTime=0}
+  clip=new Audio(src);
+  document.getElementById('stage').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  wave(1);clearInterval(speak.t);
+  const parts=LINES[key].split(/(?<=[.،!؟])\s+/);let i=0;
+  const show=()=>{bubble.classList.add('on');bubble.textContent=parts[i]};
+  clip.addEventListener('loadedmetadata',()=>{const step=(clip.duration*1000||parts.length*2600)/parts.length;show();clearInterval(speak.t);speak.t=setInterval(()=>{if(++i<parts.length)show();else clearInterval(speak.t)},step)},{once:true});
+  clip.onplay=()=>talk(true);clip.onended=clip.onpause=()=>talk(false);
+  clip.onerror=()=>{talk(false);speak(LINES[key])};
+  clip.play().catch(()=>{talk(false);speak(LINES[key])});
+}
+document.querySelectorAll('[data-speak]').forEach(b=>b.addEventListener('click',()=>speakRec(b.dataset.speak)));
 
 /* demo chat */
 const QA=[
