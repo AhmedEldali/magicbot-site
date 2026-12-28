@@ -4,6 +4,8 @@ import { COMPANY, LINKS } from "./site";
 const C = {
   en: {
     badge: "IT consultancy · Abu Dhabi",
+    hello: "Hi, I'm Elyassi — Magicbot's assistant.",
+    videoLabel: "Elyassi, the Magicbot assistant, typing on a keyboard",
     title1: "We automate how your business",
     title2: "serves its customers.",
     lead: `${COMPANY.legalEn} helps businesses and service centers in the UAE handle customer requests with AI — on the messaging channels their customers already use.`,
@@ -43,6 +45,8 @@ const C = {
   },
   ar: {
     badge: "استشارات تقنية المعلومات · أبوظبي",
+    hello: "أهلاً، أنا إلياسي، مساعد Magicbot.",
+    videoLabel: "إلياسي، مساعد Magicbot، يكتب على لوحة المفاتيح",
     title1: "نؤتمت طريقة خدمة",
     title2: "نشاطك لعملائه.",
     lead: `${COMPANY.legalAr} تساعد الشركات ومراكز الخدمات في الإمارات على إدارة طلبات عملائها بالذكاء الاصطناعي، عبر تطبيقات المراسلة التي يستخدمها عملاؤها أصلاً.`,
@@ -88,15 +92,32 @@ export default function Home({ lang }: { lang: Lang }) {
     <div dir={lang === "ar" ? "rtl" : "ltr"} lang={lang} className="flex min-h-screen flex-col bg-[#030712] font-sans text-white">
       <Header lang={lang} />
       <main>
-        <section className="mx-auto max-w-6xl px-6 pb-16 pt-20 text-center">
-          <div className="mb-6 inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-emerald-400">{c.badge}</div>
-          <h1 className="text-4xl font-bold leading-tight md:text-6xl">
-            {c.title1} <span className="text-emerald-400">{c.title2}</span>
-          </h1>
-          <p className="mx-auto mt-6 max-w-3xl text-lg text-slate-400">{c.lead}</p>
-          <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-            <a href={LINKS.email} className="rounded-xl bg-emerald-500 px-6 py-3 font-semibold text-black hover:bg-emerald-400">{c.ctaMail}</a>
-            <a href={LINKS.telegramPlatform} className="rounded-xl border border-white/15 px-6 py-3 font-semibold hover:border-emerald-400">{c.ctaBot}</a>
+        <section className="bg-[#f7e8d1] text-[#0b1220]">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-14 md:grid-cols-2 md:py-20">
+            <div className="text-center md:text-start">
+              <div className="mb-5 inline-flex rounded-full bg-[#0b1220] px-4 py-2 text-sm text-emerald-400">{c.badge}</div>
+              <p className="mb-3 text-lg font-semibold text-emerald-700">{c.hello}</p>
+              <h1 className="text-4xl font-bold leading-tight md:text-5xl">
+                {c.title1} <span className="text-emerald-700">{c.title2}</span>
+              </h1>
+              <p className="mt-6 text-lg text-[#334155]">{c.lead}</p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row md:justify-start sm:justify-center">
+                <a href={LINKS.email} className="rounded-xl bg-[#0b1220] px-6 py-3 text-center font-semibold text-white hover:bg-black">{c.ctaMail}</a>
+                <a href={LINKS.telegramPlatform} className="rounded-xl border border-[#0b1220]/30 px-6 py-3 text-center font-semibold hover:border-emerald-700">{c.ctaBot}</a>
+              </div>
+            </div>
+            <div className="flex justify-center">
+              <video
+                className="w-64 rounded-3xl shadow-2xl shadow-[#0b1220]/20 md:w-80"
+                src="/media/elyassi.mp4"
+                poster="/media/elyassi-poster.jpg"
+                autoPlay
+                muted
+                loop
+                playsInline
+                aria-label={c.videoLabel}
+              />
+            </div>
           </div>
         </section>
 
