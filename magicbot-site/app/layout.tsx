@@ -14,6 +14,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full antialiased">
+      <head>
+        <link rel="stylesheet" href="/fonts/cairo.css" />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
