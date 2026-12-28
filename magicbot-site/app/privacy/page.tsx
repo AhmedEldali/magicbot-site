@@ -5,7 +5,7 @@ import { COMPANY } from "../site";
 export const metadata: Metadata = { title: "Privacy policy | Magicbot" };
 
 const en = [
-  { h: "Who we are", p: [`This policy covers the Magicbot website, bots and platform operated by ${COMPANY.legalEn}, ${COMPANY.typeEn.toLowerCase()} (“Magicbot”, “we”). Address: ${COMPANY.addressEn}. Contact: ${COMPANY.email}.`] },
+  { h: "Who we are", p: [`This policy covers the Magicbot website, bots and platform operated by ${COMPANY.legalEn} (“Magicbot”, “we”) — ${COMPANY.typeEn}. Address: ${COMPANY.addressEn}. Contact: ${COMPANY.email}.`] },
   { h: "What we collect", p: [
     "From customers: your name, phone number, Telegram user details and the messages you send our bots, the service you request, and the documents you choose to upload for that request.",
     "If you share your location to find the nearest center, it is used once to sort the list and is not stored.",
