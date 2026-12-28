@@ -9,18 +9,15 @@ const T = {
 };
 
 export function Header({ lang }: { lang: Lang }) {
-  const t = T[lang];
   return (
     <header className="sticky top-0 z-10 border-b border-white/10 bg-[#030712]/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href={t.home} className="text-lg font-bold tracking-tight">
+        <a href="/" className="text-lg font-bold tracking-tight">
           Magic<span className="text-emerald-400">bot</span>
-        </Link>
+        </a>
         <nav className="flex items-center gap-5 text-sm text-slate-300">
-          <a href={LINKS.email} className="hover:text-white">{t.contact}</a>
-          <Link href={t.other} className="rounded-full border border-white/15 px-3 py-1 hover:border-emerald-400">
-            {t.otherLabel}
-          </Link>
+          <a href="/" className="hover:text-white">{lang === "ar" ? "الرئيسية" : "الرئيسية · Home"}</a>
+          <a href={LINKS.email} className="hover:text-white">{T[lang].contact}</a>
         </nav>
       </div>
     </header>
