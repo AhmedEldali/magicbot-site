@@ -23,7 +23,8 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none}
-.brand svg{width:44px;height:44px}
+.wm{display:inline-flex;align-items:center;font-weight:700;font-size:26px;letter-spacing:-.5px;line-height:1}.wm-o{width:1.05em;height:1.05em;margin:0 .03em;transform:translateY(.07em)}
+.hdr-r{display:flex;align-items:center;gap:14px}.signin{font-weight:700;text-decoration:none;padding:10px 4px;font-size:16px}.signin:hover{color:var(--accent)}
 nav{display:flex;gap:6px;flex-wrap:wrap}
 nav a{text-decoration:none;padding:10px 14px;border-radius:10px;font-size:16px;color:var(--soft)}
 nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--line)}
@@ -183,12 +184,9 @@ footer a{text-decoration:none;font-weight:700;white-space:nowrap}
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="#top" aria-label="ماجيك بوت">
-    <img src="/logo-mark.png" width="44" height="44" alt="" style="width:44px;height:44px">
-    ماجيك بوت
-  </a>
+  <a class="brand" href="#top" aria-label="Magicbot ماجيك بوت"><span class="wm" dir="ltr">Magicb<img src="/logo-mark.png" alt="o" class="wm-o">t</span></a>
   <nav aria-label="الأقسام"><a href="#services">الخدمات</a><a href="#how">كيف نشتغل</a><a href="#centers">لمراكز الخدمات</a><a href="#talk">تواصل</a></nav>
-  <button class="btn" type="button" data-open-chat>كلّم إلياسي</button>
+  <div class="hdr-r"><a class="signin" href="https://w.magicbot.ae/signin.html">دخول</a><button class="btn" type="button" data-open-chat>كلّم إلياسي</button></div>
 </div></header>
 
 <main id="top">
@@ -257,6 +255,7 @@ footer a{text-decoration:none;font-weight:700;white-space:nowrap}
 <g class="a-p1"><g transform="rotate(-12 56 150)"><rect x="26" y="70" width="60" height="80" rx="7" fill="var(--card)" stroke="currentColor" stroke-width="3"/><rect x="34" y="96" width="44" height="30" rx="4" fill="var(--accent)" opacity=".35"/><circle cx="72" cy="82" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="72" cy="82" r="3" fill="currentColor"/><rect x="34" y="132" width="34" height="6" rx="3" fill="currentColor"/></g></g><g class="a-p2"><g transform="rotate(0 100 150)"><rect x="70" y="70" width="60" height="80" rx="7" fill="var(--card)" stroke="currentColor" stroke-width="3"/><rect x="78" y="96" width="44" height="30" rx="4" fill="var(--accent)" opacity=".35"/><circle cx="116" cy="82" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="116" cy="82" r="3" fill="currentColor"/><rect x="78" y="132" width="34" height="6" rx="3" fill="currentColor"/></g></g><g class="a-p3"><g transform="rotate(12 144 150)"><rect x="114" y="70" width="60" height="80" rx="7" fill="var(--card)" stroke="currentColor" stroke-width="3"/><rect x="122" y="96" width="44" height="30" rx="4" fill="var(--accent)" opacity=".35"/><circle cx="160" cy="82" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="160" cy="82" r="3" fill="currentColor"/><rect x="122" y="132" width="34" height="6" rx="3" fill="currentColor"/></g></g>
 </svg><button class="hear" type="button" data-speak="s3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>اسمع</button><svg class="ok" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="50" cy="50" r="44" stroke-width="5"/><circle cx="50" cy="50" r="36" stroke-width="2"/><path d="M33 51 L45 62 L68 38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></article>
   </div>
+  <div class="ctas" style="margin-top:26px"><a class="btn main" href="https://w.magicbot.ae/signup.v3.html">ابدأ مجاناً</a><a class="btn" href="https://w.magicbot.ae/signin.html">عندي حساب</a></div>
 </div></section>
 
 <section class="band" id="how"><div class="wrap">
@@ -276,7 +275,7 @@ footer a{text-decoration:none;font-weight:700;white-space:nowrap}
 
 <section class="band" id="talk"><div class="wrap">
   <h2>جاهز؟ إلياسي ينتظرك</h2>
-  <div class="ctas"><a class="btn main" id="finalWa" href="mailto:info@magicbot.ae?subject=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D9%85%D8%A7%D8%AC%D9%8A%D9%83%20%D8%A8%D9%88%D8%AA">راسلنا</a><button class="btn" type="button" data-open-chat>كلّم إلياسي</button></div>
+  <div class="ctas"><a class="btn main" id="finalWa" href="mailto:info@magicbot.ae?subject=%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D9%85%D8%A7%D8%AC%D9%8A%D9%83%20%D8%A8%D9%88%D8%AA">راسلنا</a><button class="btn" type="button" data-open-chat>كلّم إلياسي</button><a class="btn" href="https://w.magicbot.ae/signup.v3.html">ابدأ مجاناً</a></div>
 </div></section>
 </main>
 

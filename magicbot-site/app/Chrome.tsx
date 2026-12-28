@@ -12,13 +12,15 @@ export function Header({ lang }: { lang: Lang }) {
   return (
     <header className="sticky top-0 z-10 border-b border-white/10 bg-[#030712]/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="/" className="flex items-center gap-2 text-lg font-bold tracking-tight">
-          <img src="/logo-mark.png" alt="" width={36} height={36} className="rounded-full bg-[#f4efe4] p-0.5" />
-          <span>Magic<span className="text-emerald-400">bot</span></span>
+        <a href="/" dir="ltr" aria-label="Magicbot" className="inline-flex items-center text-2xl font-bold tracking-tight">
+          Magicb
+          <img src="/logo-mark.png" alt="o" width={26} height={26} className="mx-[1px] translate-y-[2px] rounded-full bg-[#f4efe4]" />
+          t
         </a>
-        <nav className="flex items-center gap-5 text-sm text-slate-300">
-          <a href="/" className="hover:text-white">{lang === "ar" ? "الرئيسية" : "الرئيسية · Home"}</a>
-          <a href={LINKS.email} className="hover:text-white">{T[lang].contact}</a>
+        <nav dir="rtl" className="flex items-center gap-4 whitespace-nowrap text-sm text-slate-300">
+          <a href="/" className="hover:text-white">الرئيسية</a>
+          <a href="https://w.magicbot.ae/signin.html" className="hover:text-white">دخول</a>
+          <a href={LINKS.email} className="hover:text-white">تواصل</a>
         </nav>
       </div>
     </header>
