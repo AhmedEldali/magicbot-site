@@ -559,6 +559,14 @@ addEventListener('resize',()=>{place(target);track(400)});
 guide.addEventListener('click',()=>{giggle();spin();burst(12);setTimeout(()=>{target=null;pointAt(waTarget(),false)},700)});
 setInterval(()=>{if(guide.classList.contains('on')&&!document.hidden)hop()},7000);
 
+/* contact: phones open the mail app; computers open a Gmail draft in a new tab (no "choose an app" dialog) */
+(function(){
+  const GMAIL='https://mail.google.com/mail/?view=cm&fs=1&to=info@magicbot.ae&su='+encodeURIComponent('أبي أعرف عن ماجيك بوت');
+  const phone=()=>matchMedia('(pointer:coarse)').matches||/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  document.querySelectorAll('a[href^="mailto:info@magicbot.ae"]').forEach(a=>a.addEventListener('click',e=>{
+    if(phone())return;e.preventDefault();window.open(GMAIL,'_blank','noopener');
+  }));
+})();
 document.fonts.ready.then(slam);
 }
 </script>
