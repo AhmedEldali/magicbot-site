@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  icons: { icon: "/icon.png" },
   title: "Magic Bot Information Technology Consultancy | Magicbot",
   description:
     "IT consultancy in Abu Dhabi. We help UAE businesses and service centers handle customer requests with AI on the messaging channels their customers use.",
