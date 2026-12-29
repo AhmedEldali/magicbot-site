@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 type Copy = {
   title: string; lead: string; how: string; steps: string[]; get: string; gets: string[];
   pricing: string; plans: { h: string; p: string }[]; join: string; joinSteps: string[]; cta: string; bot: string;
+  login: string; haveAccount: string; newCenter: string;
 };
 
 const AR: Copy = {
@@ -42,6 +43,9 @@ const AR: Copy = {
     "أضف خدماتك وساعات العمل وموقعك، وابدأ باستقبال الطلبات.",
   ],
   cta: "سجّل مركزك",
+  login: "دخول المراكز",
+  haveAccount: "لديك حساب؟ ادخل إلى لوحة مركزك",
+  newCenter: "مركز جديد؟ أنشئ حساباً",
   bot: "جرّب بوت Magicbot",
 };
 
@@ -75,6 +79,9 @@ const EN: Copy = {
     "Add your services, working hours and location, and start receiving requests.",
   ],
   cta: "Register your center",
+  login: "Center login",
+  haveAccount: "Have an account? Log in to your dashboard",
+  newCenter: "New center? Create an account",
   bot: "Try the Magicbot bot",
 };
 
@@ -85,7 +92,8 @@ function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
       <h1 className="text-3xl font-bold leading-tight md:text-4xl">{c.title}</h1>
       <p className="mt-4 text-lg leading-relaxed text-slate-300">{c.lead}</p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <a href={LINKS.centerSignup} className="rounded-xl bg-emerald-500 px-5 py-3 font-semibold text-black hover:bg-emerald-400">{c.cta}</a>
+        <a href={LINKS.centerLogin} className="rounded-xl bg-emerald-500 px-5 py-3 font-semibold text-black hover:bg-emerald-400">{c.login}</a>
+        <a href={LINKS.centerSignup} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.newCenter}</a>
         <a href={LINKS.telegramPlatform} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.bot}</a>
       </div>
 
@@ -118,8 +126,9 @@ function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
       <ol className="mt-4 space-y-2">
         {c.joinSteps.map((s, i) => <li key={s} className="leading-relaxed text-slate-300">{i + 1}. {s}</li>)}
       </ol>
-      <div className="mt-6">
+      <div className="mt-6 flex flex-wrap items-center gap-4">
         <a href={LINKS.centerSignup} className="inline-block rounded-xl bg-emerald-500 px-5 py-3 font-semibold text-black hover:bg-emerald-400">{c.cta}</a>
+        <a href={LINKS.centerLogin} className="underline underline-offset-4 hover:text-white">{c.haveAccount}</a>
       </div>
     </article>
   );

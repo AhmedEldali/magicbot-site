@@ -15,6 +15,7 @@ export const LINKS = {
   dataEmail: `mailto:${COMPANY.dataEmail}`,
   telegramPlatform: "https://t.me/Magicbot_Eservices_Bot",
   centerSignup: "https://centers.magicbot.ae/signup/?country=AE",
+  centerLogin: "https://centers.magicbot.ae/staff/login",
 };
 
 export const UPDATED = "29 December 2026";
