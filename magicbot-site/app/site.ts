@@ -4,8 +4,8 @@ export const COMPANY = {
   legalAr: "ماجيك بوت لاستشارات تقنية المعلومات",
   typeEn: "Sole establishment licensed in Abu Dhabi, United Arab Emirates · Licence No. CN-5812574",
   typeAr: "مؤسسة فردية مرخّصة في أبوظبي، الإمارات العربية المتحدة · رخصة رقم CN-5812574",
-  addressEn: "Bad Al Mutawah 5151, Zone 24, Mohammed Bin Zayed City, Abu Dhabi, United Arab Emirates",
-  addressAr: "Bad Al Mutawah 5151، المنطقة 24، مدينة محمد بن زايد، أبوظبي، الإمارات العربية المتحدة",
+  addressEn: "Abu Dhabi, United Arab Emirates",
+  addressAr: "أبوظبي، الإمارات العربية المتحدة",
   email: "info@magicbot.ae",
 };
 
