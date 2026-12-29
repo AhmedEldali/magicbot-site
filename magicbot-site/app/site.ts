@@ -15,4 +15,4 @@ export const LINKS = {
   centerSignup: "https://ops.csglobals.com/signup/?country=AE",
 };
 
-export const UPDATED = "28 December 2026";
+export const UPDATED = "29 December 2026";
