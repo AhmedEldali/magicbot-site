@@ -18,15 +18,17 @@ const en = [
   ] },
   { h: "Who receives it", p: [
     "The service center you choose receives your request and documents, because it provides the service. The center is responsible for how it handles them in delivering its service.",
+    "When you request a service on WhatsApp, we first show you which center will receive your name and WhatsApp number, and we send nothing until you press «I agree, send my request». We record the consent text, its version and the time, for each request.",
     "Service providers that help us run the platform, such as hosting, Telegram, Meta (which delivers WhatsApp messages) and, where enabled, AI providers that process the text or voice of a message to understand what you need. Uploaded documents are not sent to AI providers.",
     "Authorities, when the law requires it.",
   ] },
   { h: "How long we keep it", p: [
     "Request records and documents are kept for as long as needed to complete the request and meet legal obligations, and according to the center's retention settings, then deleted.",
     "WhatsApp messages you send are deleted 7 days after we process them, and records of our replies after 30 days.",
+    "For WhatsApp requests: the record of your consent is kept for 24 months after the request is closed, or longer only while a dispute or legal requirement needs it, then deleted or anonymised. Notification records are kept for 90 days. Unsent drafts and expired or refused requests are deleted after 24 hours.",
   ] },
   { h: "Your rights", p: [
-    `You can ask to access, correct or delete your personal data, or object to its use, by emailing ${COMPANY.email}. We reply within 30 days. These rights follow UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data.`,
+    `You can ask to access, correct or delete your personal data, or object to its use, by emailing ${COMPANY.dataEmail}. We reply within 30 days. To delete your data, see magicbot.ae/delete-data. These rights follow UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data.`,
   ] },
   { h: "Security", p: ["Access is limited to authorised staff and secrets are stored encrypted. Each center works in its own account."] },
   { h: "Changes", p: ["We will post any change to this policy on this page with a new date."] },
@@ -46,15 +48,17 @@ const ar = [
   ] },
   { h: "من يستلم البيانات", p: [
     "المركز الذي تختاره يستلم طلبك ومستنداتك، لأنه مقدّم الخدمة، وهو المسؤول عن طريقة تعامله معها في أداء خدمته.",
+    "عند طلب خدمة عبر واتساب، نعرض عليك أولاً اسم المركز الذي سيستلم اسمك ورقم واتساب الخاص بك، ولا نرسل شيئاً حتى تضغط «أوافق وأرسل طلبي». ونسجّل نص الموافقة وإصدارها ووقتها لكل طلب.",
     "مزوّدو الخدمات الذين يساعدوننا في تشغيل المنصة، مثل الاستضافة وتيليجرام وMeta (التي توصل رسائل واتساب)، ومزوّدو الذكاء الاصطناعي حين يكونون مفعّلين، فيعالجون نص الرسالة أو صوتها لفهم ما تحتاجه. المستندات المرفوعة لا تُرسل إلى مزوّدي الذكاء الاصطناعي.",
     "الجهات الرسمية، حين يُلزمنا القانون بذلك.",
   ] },
   { h: "مدة الحفظ", p: [
     "تُحفظ سجلات الطلبات والمستندات المدة اللازمة لإتمام الطلب والوفاء بالالتزامات القانونية، ووفق إعدادات الحفظ لدى المركز، ثم تُحذف.",
     "رسائل واتساب التي ترسلها تُحذف بعد 7 أيام من معالجتها، وسجلات ردودنا بعد 30 يوماً.",
+    "لطلبات واتساب: يُحفظ سجل موافقتك 24 شهراً بعد إغلاق الطلب، ولا يُحفظ أطول من ذلك إلا ما دام نزاع أو التزام قانوني يتطلبه، ثم يُحذف أو تُزال منه البيانات التي تدل عليك. تُحفظ سجلات الإشعارات 90 يوماً. وتُحذف المسودات غير المرسلة والطلبات المنتهية أو المرفوضة بعد 24 ساعة.",
   ] },
   { h: "حقوقك", p: [
-    `يمكنك طلب الاطلاع على بياناتك الشخصية أو تصحيحها أو حذفها، أو الاعتراض على استخدامها، بمراسلة ${COMPANY.email}. نرد خلال 30 يوماً. هذه الحقوق وفق المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية.`,
+    `يمكنك طلب الاطلاع على بياناتك الشخصية أو تصحيحها أو حذفها، أو الاعتراض على استخدامها، بمراسلة ${COMPANY.dataEmail}. نرد خلال 30 يوماً. لحذف بياناتك راجع magicbot.ae/delete-data. هذه الحقوق وفق المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية.`,
   ] },
   { h: "الأمان", p: ["الوصول مقصور على الموظفين المخوّلين، والأسرار مخزّنة مشفّرة، ولكل مركز حسابه المستقل."] },
   { h: "التعديلات", p: ["ننشر أي تعديل على هذه السياسة في هذه الصفحة مع تاريخ جديد."] },

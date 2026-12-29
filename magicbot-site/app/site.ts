@@ -7,10 +7,12 @@ export const COMPANY = {
   addressEn: "Abu Dhabi, United Arab Emirates",
   addressAr: "أبوظبي، الإمارات العربية المتحدة",
   email: "info@magicbot.ae",
+  dataEmail: "admin@magicbot.ae",   // data access and deletion requests
 };
 
 export const LINKS = {
   email: `mailto:${COMPANY.email}`,
+  dataEmail: `mailto:${COMPANY.dataEmail}`,
   telegramPlatform: "https://t.me/Magicbot_Eservices_Bot",
   centerSignup: "https://ops.csglobals.com/signup/?country=AE",
 };

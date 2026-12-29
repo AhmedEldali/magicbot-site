@@ -4,8 +4,8 @@ import { COMPANY, LINKS } from "./site";
 export type Lang = "en" | "ar";
 
 const T = {
-  en: { home: "/", other: "/ar", otherLabel: "العربية", privacy: "Privacy", terms: "Terms", refunds: "Refunds & complaints", contact: "Contact us" },
-  ar: { home: "/ar", other: "/", otherLabel: "English", privacy: "الخصوصية", terms: "الشروط", refunds: "الاسترداد والشكاوى", contact: "تواصل معنا" },
+  en: { home: "/", other: "/ar", otherLabel: "العربية", privacy: "Privacy", terms: "Terms", refunds: "Refunds & complaints", deletion: "Delete your data", contact: "Contact us" },
+  ar: { home: "/ar", other: "/", otherLabel: "English", privacy: "الخصوصية", terms: "الشروط", refunds: "الاسترداد والشكاوى", deletion: "حذف البيانات", contact: "تواصل معنا" },
 };
 
 export function Header({ lang }: { lang: Lang }) {
@@ -45,6 +45,7 @@ export function Footer({ lang }: { lang: Lang }) {
           <Link href="/privacy" className="hover:text-white">{t.privacy}</Link>
           <Link href="/terms" className="hover:text-white">{t.terms}</Link>
           <Link href="/refunds" className="hover:text-white">{t.refunds}</Link>
+          <Link href="/delete-data" className="hover:text-white">{t.deletion}</Link>
         </div>
       </div>
       <p className="pb-8 text-center text-xs text-slate-500">
