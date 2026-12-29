@@ -21,7 +21,7 @@ export default function Legal({ titleEn, titleAr, en, ar }: { titleEn: string; t
         <hr className="my-14 border-white/10" />
         <article lang="ar" dir="rtl">
           <h1 className="text-3xl font-bold">{titleAr}</h1>
-          <p className="mt-2 text-sm text-slate-500">آخر تحديث: ٢٨ ديسمبر ٢٠٢٦</p>
+          <p className="mt-2 text-sm text-slate-500">آخر تحديث: ٢٩ ديسمبر ٢٠٢٦</p>
           {ar.map((s) => (
             <section key={s.h} className="mt-8">
               <h2 className="text-xl font-semibold text-emerald-400">{s.h}</h2>
