@@ -29,10 +29,10 @@ const AR: Copy = {
     "إشعار لك عند وصول كل طلب جديد.",
     "بوت باسم مركزك يستقبل عملاءك مباشرة.",
   ],
-  pricing: "الأسعار",
+  pricing: "تجربة مجانية الآن",
   plans: [
-    { h: "باقة المنصة", p: "أول 10 طلبات كل شهر مجاناً، ثم 15 درهماً لكل طلب، وبحد أقصى 499 درهماً في الشهر." },
-    { h: "البوت الخاص", p: "بوت باسم مركزك مقابل 499 درهماً شهرياً." },
+    { h: "بلا رسوم خلال التجربة", p: "سجّل مركزك واستقبل طلبات العملاء مجاناً خلال فترة التجربة." },
+    { h: "لا رسوم دون علمك", p: "سنعلن الاشتراك لاحقاً، ونبلغك بالسعر قبل أي رسوم. ولك أن تقرر بعدها هل تستمر." },
   ],
   join: "كيف تسجّل مركزك",
   joinSteps: [
@@ -62,10 +62,10 @@ const EN: Copy = {
     "A notice to you for every new request.",
     "A bot with your center's name that receives your customers directly.",
   ],
-  pricing: "Pricing",
+  pricing: "Free trial now",
   plans: [
-    { h: "Platform plan", p: "The first 10 requests each month are free, then AED 15 per request, up to AED 499 a month." },
-    { h: "Own bot", p: "A bot with your center's name for AED 499 a month." },
+    { h: "No fees during the trial", p: "Register your center and receive customer requests for free during the trial." },
+    { h: "No fees without notice", p: "We will announce a subscription later and tell you the price before any fee. Then you decide whether to continue." },
   ],
   join: "How to register your center",
   joinSteps: [
