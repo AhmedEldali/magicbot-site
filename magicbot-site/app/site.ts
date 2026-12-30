@@ -7,7 +7,6 @@ export const COMPANY = {
   addressEn: "Abu Dhabi, United Arab Emirates",
   addressAr: "أبوظبي، الإمارات العربية المتحدة",
   email: "info@magicbot.ae",
-  whatsapp: "+971 50 318 0618",     // Magicbot platform number (WhatsApp Cloud API + Business app)
   dataEmail: "admin@magicbot.ae",   // data access and deletion requests
 };
 
