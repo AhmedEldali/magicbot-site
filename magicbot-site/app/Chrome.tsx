@@ -20,7 +20,7 @@ export function Header({ lang }: { lang: Lang }) {
         <nav dir="rtl" className="flex items-center gap-4 whitespace-nowrap text-sm text-slate-300">
           <a href="/" className="hover:text-white">الرئيسية</a>
           <a href="https://w.magicbot.ae/signin.html" className="hover:text-white">دخول</a>
-          <a href={LINKS.email} className="hover:text-white">تواصل</a>
+          <a href={LINKS.whatsappPlatform} className="hover:text-white">تواصل</a>
         </nav>
       </div>
     </header>
@@ -38,6 +38,8 @@ export function Footer({ lang }: { lang: Lang }) {
           <p>{ar ? COMPANY.typeAr : COMPANY.typeEn}</p>
           <p>{ar ? COMPANY.addressAr : COMPANY.addressEn}</p>
           <p>
+            <a href={LINKS.whatsappPlatform} dir="ltr" className="text-emerald-400 hover:underline">{COMPANY.whatsapp}</a>
+            {" · "}
             <a href={LINKS.email} className="text-emerald-400 hover:underline">{COMPANY.email}</a>
           </p>
         </div>

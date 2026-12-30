@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 type Copy = {
   title: string; lead: string; how: string; steps: string[]; get: string; gets: string[];
-  pricing: string; plans: { h: string; p: string }[]; join: string; joinSteps: string[]; cta: string; bot: string;
+  pricing: string; plans: { h: string; p: string }[]; join: string; joinSteps: string[]; cta: string; bot: string; waBot: string;
   login: string; haveAccount: string; newCenter: string;
 };
 
@@ -26,7 +26,7 @@ const AR: Copy = {
   get: "ما يحصل عليه مركزك",
   gets: [
     "لوحة طلبات واحدة: كل طلب بحالته وسجلّه وبيانات العميل.",
-    "عملاء من تيليجرام الآن، ومن واتساب قريباً.",
+    "عملاء من واتساب وتيليجرام.",
     "إشعار لك عند وصول كل طلب جديد.",
     "بوت باسم مركزك يستقبل عملاءك مباشرة.",
   ],
@@ -46,7 +46,8 @@ const AR: Copy = {
   login: "دخول المراكز",
   haveAccount: "لديك حساب؟ ادخل إلى لوحة مركزك",
   newCenter: "مركز جديد؟ أنشئ حساباً",
-  bot: "جرّب بوت Magicbot",
+  bot: "Magicbot على تيليجرام",
+  waBot: "Magicbot على واتساب",
 };
 
 const EN: Copy = {
@@ -62,7 +63,7 @@ const EN: Copy = {
   get: "What your center gets",
   gets: [
     "One requests dashboard: each request with its status, history and customer details.",
-    "Customers from Telegram now, and from WhatsApp soon.",
+    "Customers from WhatsApp and Telegram.",
     "A notice to you for every new request.",
     "A bot with your center's name that receives your customers directly.",
   ],
@@ -82,7 +83,8 @@ const EN: Copy = {
   login: "Center login",
   haveAccount: "Have an account? Log in to your dashboard",
   newCenter: "New center? Create an account",
-  bot: "Try the Magicbot bot",
+  bot: "Magicbot on Telegram",
+  waBot: "Magicbot on WhatsApp",
 };
 
 function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
@@ -94,6 +96,7 @@ function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
       <div className="mt-6 flex flex-wrap gap-3">
         <a href={LINKS.centerLogin} className="rounded-xl bg-emerald-500 px-5 py-3 font-semibold text-black hover:bg-emerald-400">{c.login}</a>
         <a href={LINKS.centerSignup} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.newCenter}</a>
+        <a href={LINKS.whatsappPlatform} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.waBot}</a>
         <a href={LINKS.telegramPlatform} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.bot}</a>
       </div>
 
