@@ -46,8 +46,8 @@ const AR: Copy = {
   login: "دخول المراكز",
   haveAccount: "لديك حساب؟ ادخل إلى لوحة مركزك",
   newCenter: "مركز جديد؟ أنشئ حساباً",
-  bot: "Magicbot على تيليجرام",
-  waBot: "Magicbot على واتساب",
+  bot: "اطلب خدمة عبر تيليجرام",
+  waBot: "اطلب خدمة عبر واتساب",
 };
 
 const EN: Copy = {
@@ -83,8 +83,8 @@ const EN: Copy = {
   login: "Center login",
   haveAccount: "Have an account? Log in to your dashboard",
   newCenter: "New center? Create an account",
-  bot: "Magicbot on Telegram",
-  waBot: "Magicbot on WhatsApp",
+  bot: "Request a service on Telegram",
+  waBot: "Request a service on WhatsApp",
 };
 
 function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
