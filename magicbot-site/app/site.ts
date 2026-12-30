@@ -2,8 +2,8 @@
 export const COMPANY = {
   legalEn: "Magic Bot Information Technology Consultancy",  // licence: MAGIC BOT INFORMATION TECHNOLOGY CONSULTANCY
   legalAr: "ماجيك بوت لاستشارات تقنية المعلومات",
-  typeEn: "Sole establishment licensed in Abu Dhabi, United Arab Emirates · Licence No. CN-5812574",
-  typeAr: "مؤسسة فردية مرخّصة في أبوظبي، الإمارات العربية المتحدة · رخصة رقم CN-5812574",
+  typeEn: "Licensed in Abu Dhabi, United Arab Emirates · Licence No. CN-5812574 · Commercial Registration No. 6945107",
+  typeAr: "مرخّصة في أبوظبي، الإمارات العربية المتحدة · رخصة رقم CN-5812574 · سجل تجاري رقم 6945107",
   addressEn: "Abu Dhabi, United Arab Emirates",
   addressAr: "أبوظبي، الإمارات العربية المتحدة",
   email: "info@magicbot.ae",
